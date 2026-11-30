@@ -1,0 +1,25 @@
+{
+  "candidate_id": "R401_OPT_01",
+  "plant_recipe_R401": {
+    "T": 80.0,
+    "eq_B": 1.02,
+    "solvent": 3.0,
+    "t_dose": 1.0,
+    "cat": 0.75
+  },
+  "predicted_plant_outcome": {
+    "yield_pct": 94.42,
+    "yield_pct_90pi": [
+      86.06,
+      100.0
+    ],
+    "impurity_pct": 0.0966,
+    "impurity_pct_90pi": [
+      0.0,
+      0.2645
+    ],
+    "cost_eur_per_kg": 68.42,
+    "pmi": 6.25
+  },
+  "one_line_rationale": "Balances low 500 L cost (~68.42 EUR/kg P) with strong impurity I margin (<=0.15%) and mobile slurry (>=3.0 L/kg) under R-401 scale-up."
+}

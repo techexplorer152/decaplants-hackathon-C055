@@ -1,0 +1,4 @@
+candidate_id: C055
+api_url: https://hackathon-api.decaplants.com
+token: dp_46hNCX_Jj-LtvAipanCxDCpU
+Keep this token private. It identifies you and holds your experiment budget.
